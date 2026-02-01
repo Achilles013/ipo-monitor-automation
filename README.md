@@ -110,8 +110,10 @@ Manual trigger for testing:
 
 **Abobakr Elhussaini Elshaikh**  
 Senior Business Development Executive & Economic Researcher  
-[LinkedIn](https://linkedin.com/in/YOUR_PROFILE) | [Portfolio](https://YOUR_PORTFOLIO)
+
 
 ---
+## Submission Note
 
-*Automation test completed as part of AI & Workflow Automation Architect application.* 
+Automation developed for AI & Workflow Automation Architect.
+
