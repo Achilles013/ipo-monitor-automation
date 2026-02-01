@@ -28,7 +28,8 @@ ipo-monitor-automation/
 ├── screenshots/            # Proof of scheduling and execution
 │   ├── task_scheduler.png
 │   ├── code_overview.png
-│   └── output_results.png
+│   └── output_results.png 
+│   └── ipo_monitor_demo Screen Recording.mp4
 └── README.md
 ```
 
@@ -116,4 +117,5 @@ Senior Business Development Executive & Economic Researcher
 ## Submission Note
 
 Automation developed for AI & Workflow Automation Architect.
+
 
