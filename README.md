@@ -4,11 +4,11 @@ Automated daily monitoring of US stock market IPOs with offer amounts exceeding 
 
 ## Features
 
-- ✅ Monitors same-day US IPOs only (not future IPOs)
-- ✅ Filters for offer amount (IPO price × shares) > $200 million
-- ✅ Automated daily execution at 9:00 AM Dubai time
-- ✅ Outputs results to timestamped text files
-- ✅ No API keys required (uses NASDAQ public data)
+-  Monitors same-day US IPOs only (not future IPOs)
+-  Filters for offer amount (IPO price × shares) > $200 million
+-  Automated daily execution at 9:00 AM Dubai time
+-  Outputs results to timestamped text files
+-  No API keys required (uses NASDAQ public data)
 
 ## Technical Stack
 
@@ -29,7 +29,7 @@ ipo-monitor-automation/
 │   ├── task_scheduler.png
 │   ├── code_overview.png
 │   └── output_results.png 
-│   └── ipo_monitor_demo Screen Recording.mp4
+│   └── ipo_monitor  Screen Recording.mp4
 └── README.md
 ```
 
@@ -117,5 +117,6 @@ Senior Business Development Executive & Economic Researcher
 ## Submission Note
 
 Automation developed for AI & Workflow Automation Architect.
+
 
 
