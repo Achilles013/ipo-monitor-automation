@@ -13,9 +13,9 @@ Automated daily monitoring of US stock market IPOs with offer amounts exceeding 
 ## Technical Stack
 
 - **Language:** Python 3.12
-- **APIs:** NASDAQ IPO Calendar (free, public)
+- **APIs:** NASDAQ public IPO calendar endpoints (no authentication required)
 - **Scheduling:** Windows Task Scheduler (configured for 9:00 AM Dubai time)
-- **Dependencies:** requests, pytz, python-dotenv
+- **Dependencies:** requests, pytz
 
 ## Project Structure
 ```
@@ -35,7 +35,7 @@ ipo-monitor-automation/
 
 ## How It Works
 
-1. **Data Fetching:** Connects to NASDAQ API to retrieve today's IPO calendar
+1. **Data Fetching:** Retrieves today’s IPO calendar from NASDAQ public data endpoints
 2. **Filtering:** Calculates offer amount (price × shares) and filters for >$200M
 3. **Output:** Saves results to timestamped text file (`ipo_results_YYYYMMDD_HHMMSS.txt`)
 4. **Scheduling:** Runs automatically via Windows Task Scheduler at 9:00 AM Dubai time (05:00 UTC)
@@ -105,6 +105,7 @@ Manual trigger for testing:
 
 - **Sample Data:** When NASDAQ API is unavailable, script falls back to sample IPO data for demonstration
 - **No Email:** Current implementation saves to file; production deployment would integrate with AWS SES or SendGrid
+- .env support is included for optional future integrations (email, APIs), though not required for current execution.
 - **Timezone:** All times are Dubai time (UTC+4)
 
 ## Author
@@ -117,6 +118,7 @@ Senior Business Development Executive & Economic Researcher
 ## Submission Note
 
 Automation developed for AI & Workflow Automation Architect.
+
 
 
 
